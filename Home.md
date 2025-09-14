@@ -19,3 +19,5 @@ Phase 1 - Basic modelling and user interface.
 Phase 2 - Improved character creation process and data persistence.  
 Phase 3 - Implemented graphical user interface. Allows cycling from first character to last character and vice versa.  
 Phase 4 - Not yet started.
+
+The database comes with four premade characters. Upon loading the provided save file (`data\characterdatabase.json`), a few more premade characters will be added into the database. All of these premade characters are lore-accurate.
